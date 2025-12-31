@@ -1,0 +1,64 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(9, 40px);
+  grid-template-rows: repeat(9, 40px);
+  gap: 2px;
+}
+
+.cell {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  font-size: 18px;
+  background-color: lightgray;
+  border: 1px solid #999;
+  box-sizing: border-box;
+}
+
+.btncontainer {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  margin: 5px;
+}
+
+.validatebtn {
+  padding: 5px 10px;
+  background-color: blue;
+  color: white;
+  border-radius: 5px;
+  border-style: none;
+}
+
+.clearbtn {
+  padding: 5px 10px;
+  background-color: red;
+  color: white;
+  border-radius: 5px;
+  border-style: none;
+}
+
+/* Chrome, Safari, Edge */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input {
+  overflow: hidden; /* hides scrollbars */
+  white-space: nowrap; /* prevents wrapping */
+}
